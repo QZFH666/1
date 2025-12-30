@@ -1,229 +1,229 @@
-<超文本标记语言朗="zh-CN">
-<头>
-<元内容="宽度=设备宽度，初始比例=1.0，最大比例=1.0，用户可缩放=0"姓名="视口">
-<元内容="是"姓名="支持apple-mobile-web-app">
-<元 内容="是"" 姓名="是="苹果触摸全屏">
-元内容=元内容="黑色"姓名="apple-mobile-web-app-status-bar-style">
-<元内容="320"姓名="MobileOptimized">
-<标题>官方网页</标题>
-<风格>
-.容器 {
-宽度：100px；
-高度：100px；
-位置: 绝对的;
-顶端: 50%;
-左: 50%;
-改变: 翻译(-50%, -50%);
+<html lang="zh-CN">
+<head>
+  <meta content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=0" name="viewport">
+  <meta content="yes" name="apple-mobile-web-app-capable">
+  <meta content="yes" name="apple-touch-fullscreen">
+  <meta content="black" name="apple-mobile-web-app-status-bar-style">
+  <meta content="320" name="MobileOptimized">
+  <title>官方网页</title>
+<style>
+.container {
+        width: 100px;
+        height: 100px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
     }
 
-.点
-宽度：
-高度：
-边界半径:
-背景色: #
-位置: 绝对的;
-顶端:
-底部:
-左:
-正确的:
-边缘: 自动;
-    }
-
-.
-背景色：#f74d75；
-    }
-
-    .dot-2 {
-        背景色：#10Beae；
-    }
-
-    .dot-1 {
-        背景色：#ffe386；
+    .dot {
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        background-color: #000;
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        margin: auto;
     }
 
     .dot-3 {
-        背景色：#f74d75；
-        动画: 点-3-移动 2s 缓解 无限的;
+        background-color: #f74d75;
     }
 
-    @keyframes 点-3-移动 {
+    .dot-2 {
+        background-color: #10beae;
+    }
+
+    .dot-1 {
+        background-color: #ffe386;
+    }
+
+    .dot-3 {
+        background-color: #f74d75;
+        animation: dot-3-move 2s ease infinite;
+    }
+
+    @keyframes dot-3-move {
         20% {
-            改变: 规模(1)
+            transform: scale(1)
         }
 
         45% {
-            改变: translateY(-18PX) 规模(.45)
+            transform: translateY(-18px) scale(.45)
         }
 
         60% {
-            改变: translateY(-25PX) 规模(.45)
+            transform: translateY(-25px) scale(.45)
         }
 
         80% {
-            改变: translateY(-25PX) 规模(.45)
+            transform: translateY(-25px) scale(.45)
         }
 
         100% {
-            改变: translateY(0PX) 规模(1)
+            transform: translateY(0px) scale(1)
         }
     }
 
     .dot-2 {
-        背景色：#10Beae；
-        动画: dot-2-move 2s 缓解 无限的;
+        background-color: #10beae;
+        animation: dot-2-move 2s ease infinite;
     }
 
     .dot-1 {
-        背景色：#ffe386；
-        动画: 点-1-移动 2s 缓解 无限的;
+        background-color: #ffe386;
+        animation: dot-1-move 2s ease infinite;
     }
 
     @keyframes dot-2-move {
         20% {
-            改变: 规模(1)
+            transform: scale(1)
         }
 
         45% {
-            改变: 翻译(-16PX, 12PX) 规模(.45)
+            transform: translate(-16px, 12px) scale(.45)
         }
 
         60% {
-            改变: 翻译(-20PX, 15PX) 规模(.45)
+            transform: translate(-20px, 15px) scale(.45)
         }
 
         80% {
-            改变: 翻译(-20PX, 15PX) 规模(.45)
+            transform: translate(-20px, 15px) scale(.45)
         }
 
         100% {
-            改变: translateY(0PX) 规模(1)
+            transform: translateY(0px) scale(1)
         }
     }
 
-    @keyframes 点-1-移动 {
+    @keyframes dot-1-move {
         20% {
-            改变: 规模(1)
+            transform: scale(1)
         }
 
         45% {
-            改变: 翻译(16PX, 12PX) 规模(.45)
+            transform: translate(16px, 12px) scale(.45)
         }
 
         60% {
-            改变: 翻译(20PX, 15PX) 规模(.45)
+            transform: translate(20px, 15px) scale(.45)
         }
 
         80% {
-            改变: 翻译(20PX, 15PX) 规模(.45)
+            transform: translate(20px, 15px) scale(.45)
         }
 
         100% {
-            改变: translateY(0PX) 规模(1)
+            transform: translateY(0px) scale(1)
         }
     }
 
-    .容器 {
-        宽度: 100PX;
-        高度: 100PX;
-        位置: 绝对的;
-        顶端: 50%;
-        左: 50%;
-        改变: 翻译(-50%, -50%);
-        动画: 旋转-移动 2s 易进易出 无限的;
+    .container {
+        width: 100px;
+        height: 100px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        animation: rotate-move 2s ease-in-out infinite;
     }
 
-    @keyframes 旋转-移动 {
+    @keyframes rotate-move {
         55% {
-            改变：翻译(-50%, -50%) 旋转(0deg)
+            transform: translate(-50%, -50%) rotate(0deg)
         }
 
         80% {
-            改变: 翻译(-50%, -50%) 旋转(360deg)
+            transform: translate(-50%, -50%) rotate(360deg)
         }
 
         100% {
-            改变: 翻译(-50%, -50%) 旋转(360deg)
+            transform: translate(-50%, -50%) rotate(360deg)
         }
     }
-.容器 {
-        宽度: 100PX;
-        高度: 100PX;
-        位置: 绝对的;
-        顶端: 50%;
-        左: 50%;
-        改变: 翻译(-50%, -50%);
+.container {
+        width: 100px;
+        height: 100px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
     }
 
-    .点 {
-        宽度: 15PX;
-        高度: 15PX;
-        边界半径: 50%;
-        背景色: #000;
-        位置: 绝对的;
-        顶端: 0;
-        底部: 0;
-        左: 0;
-        正确的: 0;
-        边缘: 自动;
+    .dot {
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        background-color: #000;
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        margin: auto;
     }
 
     .dot-3 {
-        背景色：#f74d75；
+        background-color: #f74d75;
     }
 
     .dot-2 {
-        背景色：#10Beae；
+        background-color: #10beae;
     }
 
-.dot-1{
-背景色：#ffe386；
+    .dot-1 {
+        background-color: #ffe386;
     }
 
-.dot-3{
-背景色：#f74d75；
-动画：点-3-移动2s缓解无限的；
+    .dot-3 {
+        background-color: #f74d75;
+        animation: dot-3-move 2s ease infinite;
     }
 
-@keyframes 点-3-移动{
-20% {
-改变: 规模(1)
+    @keyframes dot-3-move {
+        20% {
+            transform: scale(1)
         }
 
-45% {
-改变：translateY(-18PX)规模(.45)
+        45% {
+            transform: translateY(-18px) scale(.45)
         }
 
-60% {
-改变：translateY(-25PX)规模(.45)
+        60% {
+            transform: translateY(-25px) scale(.45)
         }
 
-80% {
-改变：translateY(-25PX)规模(.45)
+        80% {
+            transform: translateY(-25px) scale(.45)
         }
 
-100% {
-改变：translateY(0px)规模(1)
+        100% {
+            transform: translateY(0px) scale(1)
         }
     }
 
-.dot-2{
-背景色：#10Beae；
-动画：dot-2-move2s缓解无限的；
+    .dot-2 {
+        background-color: #10beae;
+        animation: dot-2-move 2s ease infinite;
     }
 
-.dot-1{
-背景色：#ffe386；
-动画：点-1-移动2s缓解无限的；
+    .dot-1 {
+        background-color: #ffe386;
+        animation: dot-1-move 2s ease infinite;
     }
 
-@keyframes dot-2-move{
-20% {
-改变: 规模(1)
+    @keyframes dot-2-move {
+        20% {
+            transform: scale(1)
         }
 
-45% {
-改变：翻译(-16PX，12px)规模(.45)
+        45% {
+            transform: translate(-16px, 12px) scale(.45)
         }
 
-60% {
-改变:
+        60% {
+            transform: 
